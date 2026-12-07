@@ -527,16 +527,6 @@ window.SITE = {
       text: [
         { en: 'Industrial buildings are architecture too. At the entrance to the plant, the administration building floats a glazed office block over a reflecting pool, giving a piece of energy infrastructure a calm, civic front.', zh: '工业建筑同样是建筑。厂前区的综合楼将通透的办公体量悬于景观水池之上，为一座能源基础设施带来了沉静的、属于城市的正面。' }
       ]
-    },
-    {
-      slug: 'shishan-water-plant', cat: 'infrastructure', year: null, area: null,
-      name: { en: 'Shishan Water Purification Plant', zh: '苏州高新区狮山水质净化厂' },
-      loc: { en: 'Suzhou New District', zh: '苏州高新区' },
-      tag: { en: 'Infrastructure that reads as a park.', zh: '看上去像公园的市政设施。' },
-      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
-      text: [
-        { en: 'A water purification plant in the dense centre of Suzhou New District, beside an elevated expressway and surrounded by housing. The works are kept low and covered with planting, so that from the towers around it the plant looks like a piece of green.', zh: '净化厂位于苏州高新区的密集城区，紧邻高架快速路，四周是住宅。厂区建筑压低并覆以绿化，从周围的高楼望下来，它更像一片绿地。' }
-      ]
     }
   ]
 };
