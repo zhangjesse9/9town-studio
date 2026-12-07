@@ -98,6 +98,9 @@ window.SITE = {
       { n: '90+', l: { en: 'Published papers', zh: '发表学术论文' } },
       { n: '10+', l: { en: 'Books and translations', zh: '专著与译著' } }
     ],
+    galleryTitle: { en: 'The Studio', zh: '工作环境' },
+    galleryNote: { en: '9-Town Studio, Moon Bay International Center, Suzhou', zh: '九城都市苏州总部 · 月亮湾国际中心' },
+    galleryLink: { en: 'View the interior project', zh: '查看室内设计项目' },
     servicesTitle: { en: 'What we do', zh: '业务范围' },
     services: [
       { en: 'Urban design', zh: '城市设计' },
@@ -336,12 +339,12 @@ window.SITE = {
       slug: 'office-interior', cat: 'workplace', year: 2023,
       name: { en: '9-Town Studio Office', zh: '九城都市办公室室内设计' },
       loc: { en: 'Moon Bay International Center, Suzhou Industrial Park', zh: '苏州工业园区 月亮湾国际中心' },
-      tag: { en: 'Our own floor: white rooms, coloured boxes, and models everywhere.', zh: '我们自己的一层楼：白色空间、彩色盒子，到处是模型。' },
+      tag: { en: 'A white field punctuated by volumes of colour: a workplace shaped around the act of designing.', zh: '以纯白为底，以色彩为界，一处为设计思考而营造的工作场所。' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
       text: [
-        { en: 'The studio\'s own workplace occupies the ninth floor of the Moon Bay International Center. A calm white floor plate is broken up by boxes of saturated colour, orange, yellow, red, green and deep blue, that hold meeting rooms, libraries, phone booths and stores.', zh: '九城都市自己的工作空间位于月亮湾国际中心九楼。安静的白色平面被一组饱和色彩的盒子打破——橙、黄、红、绿与深蓝，里面是会议室、资料库、电话间与储藏。' },
-        { en: 'The coloured volumes do the work of walls without closing the space. Between them, long open studios run to the windows, and a gallery of architectural models doubles as the route through the office.', zh: '彩色体块承担了墙的作用，却没有把空间隔死。它们之间，开敞的工作区一直延伸到窗边，建筑模型的陈列廊同时也是穿过办公室的路径。' },
-        { en: 'As in our buildings, the generous parts are the ones without a fixed use: wide corridors, sofas by the glass, a round window onto the city. They are where a studio of architects actually talks.', zh: '和我们的建筑一样，最慷慨的部分是那些没有固定功能的空间：宽走廊、窗边的沙发、望向城市的圆窗。这些地方，才是一群建筑师真正交谈的地方。' }
+        { en: 'The studio occupies the ninth floor of the Moon Bay International Center in Suzhou Industrial Park. The floor plate is treated as a single, continuous white field, a neutral ground on which drawings, models and people come to the fore.', zh: '事务所位于苏州工业园区月亮湾国际中心九层。整层平面被处理为一片连续、纯净的白色场域，作为中性的背景，让图纸、模型与人成为空间的主角。' },
+        { en: 'Within this field, a series of volumes in saturated orange, yellow, red, green and deep blue house meeting rooms, archives and quiet rooms. They define territories without closing them off, so that open studios extend uninterrupted towards the windows and a gallery of models becomes the main route through the office.', zh: '白色场域之中，橙、黄、红、绿与深蓝的饱和色体块容纳会议、资料与静思等功能。它们界定空间而不封闭空间：开敞的设计工作区一直延伸至窗前，模型陈列廊则成为贯穿整层的主要路径。' },
+        { en: 'The interior extends the principle behind the studio\'s architecture. The most generous spaces are those without a prescribed use: wide passages, places to pause by the glass, a circular opening framing the city. It is here that discussion, critique and chance encounter, the essential life of a design studio, take place.', zh: '这一室内设计延续了事务所建筑创作的核心理念：最慷慨的空间，恰恰是那些没有预设功能的部分，宽阔的通道、临窗的停留处、框取城市景观的圆窗。讨论、评图与不期而遇的交流，这些设计工作中最本质的部分，正发生在这里。' }
       ]
     },
     {

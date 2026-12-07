@@ -260,6 +260,7 @@
       '<section class="wrap cols"><div class="stats" data-r>' + D.stats.map(function (s) {
         return '<div><b>' + s.n + '</b><span class="mono">' + esc(t(s.l)) + '</span></div>';
       }).join('') + '</div><div class="prose">' + D.paras.map(function (x) { return '<p data-r>' + esc(t(x)) + '</p>'; }).join('') + '</div></section>' +
+      studioGallery() +
       '<section class="svc"><div class="wrap"><h2 class="mono kick">(' + esc(t(D.servicesTitle)) + ')</h2><ul>' + D.services.map(function (s, i) {
         return '<li data-r><i class="mono">' + pad(i + 1) + '</i>' + esc(t(s)) + '</li>';
       }).join('') + '</ul></div></section>' +
@@ -268,6 +269,16 @@
         return '<li><span class="mono">' + pad(i + 1) + '</span><div><strong>' + esc(t(b)) + '</strong></div></li>';
       }).join('') + '</ul></div></section>' +
       '<section class="wrap cta"><a class="big" href="#projects">' + esc(u('allProjects')) + ' ' + arrow() + '</a></section>';
+  }
+
+  function studioGallery() {
+    var D = S.studio, imgs = (G['office-interior'] || []).filter(function (x, i) { return [1, 2, 3, 4, 6, 8].indexOf(i) !== -1; });
+    if (!imgs.length) return '';
+    return '<section class="wrap sg"><header class="sg-h" data-r><h2>' + esc(t(D.galleryTitle)) + '</h2><p class="mono">' + esc(t(D.galleryNote)) + '</p></header>' +
+      '<div class="sg-g">' + imgs.map(function (m, i) {
+        return '<figure data-r><img loading="lazy"' + sizes(m.f, i === 0 ? '(max-width: 760px) 100vw, 66vw' : '(max-width: 760px) 100vw, 33vw') + ' alt=""></figure>';
+      }).join('') + '</div>' +
+      '<a class="lnk" href="#p-office-interior">' + esc(t(D.galleryLink)) + ' ' + arrow() + '</a></section>';
   }
 
   function person() {
