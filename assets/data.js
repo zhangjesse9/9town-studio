@@ -3,7 +3,7 @@ window.SITE = {
   ui: {
     projects: { en: 'Projects', zh: '作品' },
     studio: { en: 'Studio', zh: '事务所' },
-    architect: { en: 'Architect', zh: '建筑师' },
+    architect: { en: 'Architects', zh: '建筑师' },
     contact: { en: 'Contact', zh: '联系' },
     all: { en: 'All', zh: '全部' },
     grid: { en: 'Grid', zh: '图块' },
@@ -188,6 +188,33 @@ window.SITE = {
     ]
   },
 
+  partners: {
+    title: { en: 'Partners', zh: '合伙人' },
+    people: [
+      {
+        img: 'yu-lei.jpg',
+        name: { en: 'Yu Lei', zh: '于雷' },
+        role: { en: 'Partner', zh: '合伙人' },
+        titles: { en: 'Registered Architect (Class 1) · Professor-level Senior Engineer', zh: '一级注册建筑师 · 研究员级高级工程师' },
+        bio: [
+          { en: 'Yu Lei studied architecture at Southeast University under Professor Qi Kang, completing his bachelor\'s degree in 1995, his master\'s in 1998 and his doctorate in 2002. He is an external graduate supervisor at Southeast University and, since 2019, a design tutor at the College of Architecture and Urban Planning, Tongji University.', zh: '于雷先后于1995年、1998年、2002年获东南大学建筑学学士、硕士与博士学位，硕士与博士导师均为齐康教授。现为东南大学研究生院校外指导教师，2019年起任同济大学建筑与城市规划学院设计导师。' },
+          { en: 'His research covers the public value of space and strategies for designing public places, educational buildings, and regionalist design. In 2018 he received the 11th Young Architect Award of the Architectural Society of China.', zh: '研究方向为空间公共性与公共空间设计策略、教育建筑设计，以及基于地域主义的设计策略。2018年获中国建筑学会第11届青年建筑师奖。' }
+        ],
+        works: ['huaqiao-art-sports-center', 'jishan-kindergarten']
+      },
+      {
+        img: 'chen-yong.jpg',
+        name: { en: 'Chen Yong', zh: '陈泳' },
+        role: { en: 'Partner', zh: '合伙人' },
+        titles: { en: 'Professor and Doctoral Supervisor, Tongji University', zh: '同济大学教授、博士生导师' },
+        bio: [
+          { en: 'Chen Yong received his bachelor\'s, master\'s and doctoral degrees in architecture from Southeast University (1993, 1996, 2000) under Professor Qi Kang, followed by postdoctoral work at Tongji University with Professor Lu Jiwei. He has taught at Tongji\'s College of Architecture and Urban Planning since 2003 and was a visiting scholar at the Royal Danish Academy of Fine Arts in 2008–09.', zh: '陈泳于1993年、1996年、2000年获东南大学建筑学学士、硕士与工学博士学位，导师齐康教授；2001—2002年在同济大学博士后流动站工作，导师卢济威教授。2003年起任教于同济大学建筑与城市规划学院，2008—2009年为丹麦皇家建筑学院访问学者。' },
+          { en: 'His work focuses on urban regeneration and urban design, people-centred street design and walkable neighbourhoods. He is a community planner for Shanghai\'s Yangpu District, serves on the urban design committees of the Urban Planning Society of China and the Architectural Society of China, and since 2023 has advised Suzhou on the quality of its street spaces.', zh: '研究方向为城市更新与城市设计、人性化街道设计与步行友好社区。现为上海市杨浦区社区规划师，中国城市规划学会城市设计学委会委员、中国建筑学会城市设计分会理事，2023年起受聘为苏州市“以人为本街道空间品质塑造”特聘专家。' }
+        ],
+        works: ['xushuguan-bridges', 'fangting-water-courtyard']
+      }
+    ]
+  },
   contact: {
     title: { en: 'Come and find us.', zh: '欢迎来找我们。' },
     note: {
@@ -202,6 +229,167 @@ window.SITE = {
   },
 
   projects: [
+    {
+      slug: 'fangting-water-courtyard', cat: 'culture', year: 2025, design: '2022–2023', area: 103661,
+      name: { en: '"One Point" Fangting Water Courtyard', zh: '“一点”方厅水院' },
+      loc: { en: 'Yangtze Delta Demonstration Zone, Qingpu, Shanghai', zh: '上海 青浦 长三角一体化示范区' },
+      tag: { en: 'A square courtyard of water where three provinces meet.', zh: '三地交界处，一座以水为魂的“四合院”。' },
+      client: { en: 'Yangtze River Delta Demonstration Zone New Development Construction Co.', zh: '长三角一体化示范区新发展建设有限公司' },
+      lead: { en: 'Duan Jin (chief planner); Chen Yong, Ji Song (concept); Zhang Yingpeng (project lead)', zh: '段进（总规划师）；陈泳、季松（方案主创）；张应鹏（项目负责人）' },
+      partner: { en: 'Southeast University Urban Planning & Design Institute; Architects & Engineers Co. of Southeast University', zh: '南京东南大学城市规划设计研究院、东南大学建筑设计研究院' },
+      materials: { en: 'White terracotta, black granite, grey UHPC panels, engineered timber', zh: '白色陶板、黑色花岗石、灰色UHPC装饰板、实木复合板' },
+      text: [
+        { en: 'The Fangting Water Courtyard is the "one point" at the heart of the Water Town Living Room, built where Shanghai, Jiangsu and Zhejiang meet. It follows the square plan of the traditional Chinese city and the water-centred space of the Jiangnan garden: a courtyard 450 metres long and 350 metres wide, about 104,000 m² in all, made of five halls and three bridges.', zh: '方厅水院是水乡客厅“一点一心”空间格局中的“一点”，位于沪苏浙三地交界处。设计延续传统营城的“方正形制”，传承江南园林以水为魂的空间基因：南北长450米、东西宽350米，总建筑面积约10.4万平方米，由五馆三桥组成。' },
+        { en: 'The Yangtze Delta Hall stands at the south end of the axis, with themed halls for Shanghai, Jiangsu, Zhejiang and Anhui at the four corners. White terracotta, black granite and grey UHPC panels recall the white walls and dark tiles of the water towns without imitating them. Visitors can arrive by boat at the southern entrance and step straight from the landing into the hall.', zh: '长三角馆居于中轴南端，沪苏浙皖四个主题馆分设四角。白色陶板、黑色花岗石与灰色UHPC装饰板，以极简线条写意地表达粉墙黛瓦的江南基调。南向礼仪入口延续“船厅院落”的水乡基因，游人可驾舟由河埠直入展馆。' },
+        { en: 'Three covered timber-roofed footbridges, 262 and 176 metres long, cross the Taipu River and the provincial borders, so that all three regions are a fifteen-minute walk apart. Inspired by the covered bridges of Jiangnan, they are the first modern bridges in China to rebuild the traditional dougong bracket in welded steel.', zh: '三座步行廊桥跨越太浦河与行政边界，东西桥总长262米、北桥176米，打造“15分钟走遍沪苏浙”的慢行系统。廊桥灵感源自江南木构风雨廊桥，以全钢结构焊接工艺重现传统斗拱，是全国首个采用斗拱形式的现代廊桥。' }
+      ]
+    },
+    {
+      slug: 'xiangcheng-wfls-primary', cat: 'education', year: 2023, area: 51298,
+      name: { en: 'Shanghai World Foreign Language Academy Xiangcheng Experimental Primary School', zh: '上海世外教育附属相城高新区实验小学' },
+      loc: { en: 'Xiangcheng, Suzhou', zh: '苏州 相城区' },
+      tag: { en: 'No ceremonial forecourt: the sports ground gets the grand facade instead.', zh: '不要礼仪广场，把最隆重的立面留给运动场。' },
+      client: { en: 'Yuanhe Subdistrict Office, Xiangcheng District', zh: '苏州市相城区人民政府元和街道办事处' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      team: { en: 'Huang Zhiqiang, Qian Zhou, Dong Xiaoshuang', zh: '黄志强、钱舟、董霄霜' },
+      text: [
+        { en: 'A 48-class primary school and an 18-class kindergarten on 4.7 hectares beside the Chaoyang River. The main entrance faces west, towards the city\'s Second Workers\' Cultural Palace, so the west facade is the most finely detailed, with a semicircular louvred roof over the entrance as a nod to the traditional pitched roof.', zh: '一所48班小学与18班幼儿园，用地约4.7公顷，南临朝阳河。主入口朝西，与西侧的苏州市第二工人文化宫相呼应，因此西立面最为精致细腻；入口处的半圆形格栅坡顶，是向传统坡屋顶的致敬。' },
+        { en: 'The entrance plaza is handed back to the city, and parents wait under the big roof rather than outside a gate. Drop-off happens underground: cars enter from the north, children wait in a sunken courtyard and walk straight up into the school, and the kindergarten has its own separate drop-off.', zh: '西入口广场退还给城市，形成交互式界面，家长在广场与大屋顶下等候。接送在地下完成：车辆由北侧进入地下车库，学生经下沉接送庭院直达教学区，幼儿园的地下接送区与小学完全分开。' },
+        { en: 'The north and south sides simply step back from the street. The east side is where the building speaks loudest: broad terraces and stairs, strong colour and a huge overhanging roof turn the playing field into a "sports square" that is also a view for the city.', zh: '南北两侧只是正常后退，没有所谓的礼仪广场。东立面才是“浓墨重彩”的一笔：宽大的平台与台阶、丰富的色彩、巨大的挑檐，宣告了运动场作为“运动广场”的身份，也成为城市的一道风景。' }
+      ]
+    },
+    {
+      slug: 'changshu-culture-sports-center', cat: 'culture', year: 2023,
+      name: { en: 'Changshu Economic Development Zone Culture & Sports Center', zh: '常熟经开区文体中心' },
+      loc: { en: 'Changshu, Jiangsu', zh: '江苏 常熟' },
+      tag: { en: 'Seven streams to the sea: a city living room with a theatre, rink and pool.', zh: '“七溪通海”：一座开放的城市客厅。' },
+      materials: { en: 'White stone, glass curtain wall', zh: '白色石材、玻璃幕墙' },
+      text: [
+        { en: 'One building holds a 600-seat theatre, sports halls, an ice rink, a swimming pool and a bookshop, gathered around an open civic living room. Several passages open towards the city park to the east, splitting the building into separate blocks for each use.', zh: '文体中心集合了600座剧场、球馆、冰场、泳池与书店，以开放的市民客厅为中心，形成一站式城市文体综合体。面向东侧城市公园的若干空间通廊，以“七溪通海”的形态将建筑划分为不同功能模块。' },
+        { en: 'Each passage becomes a lobby, an atrium or a place to rest, lit by rooflights and glazing and looking out to the park. The passages are linked across at different levels, so a continuous public route of terraces and stairs runs through the whole building.', zh: '各个通廊自然形成门厅、中庭与休憩空间，天窗与玻璃将自然光引入室内，并与公园形成视线对话。纵向通廊在不同标高被横向联系起来，以连续的活动平台串联各功能体块，形成贯穿整栋建筑的公共空间骨架。' },
+        { en: 'The folded roof recalls the zone\'s image of "the tide flowing into the sea". Fine white stone and clear glass give a sculptural facade, solid and open at once. Architecture, facade, landscape and interiors were designed together, so the same language runs from the street to the auditorium.', zh: '连续折叠的屋面呼应开发区“潮入大海”的文化意象，精致的白色石材与通透的玻璃幕墙形成雕塑感的立面，浑厚又不失灵动。建筑、幕墙、景观与内装一体化设计，让设计语言从街道一直延续到剧场。' }
+      ]
+    },
+    {
+      slug: 'peixian-innovation-park', cat: 'workplace', year: 2023,
+      name: { en: 'Peixian Innovation Industrial Park, Phase I', zh: '沛县创新产业园一期' },
+      loc: { en: 'Peixian, Xuzhou, Jiangsu', zh: '江苏 徐州 沛县' },
+      tag: { en: 'Three buildings that read as one civic block.', zh: '三栋建筑，一个城市整体。' },
+      text: [
+        { en: 'The 4.3-hectare site sits in the middle of Peixian\'s civic centre, between the county government, the courts and the procuratorate, with Dafengge Square at its south-east corner. It needed to be a cultural landmark as well as a place of work.', zh: '项目用地约4.3公顷，位于沛县行政中心：东侧为县人民政府，西侧为法院与检察院，东南角是大风歌广场。这里既是行政中心的重要节点，也是城市的文化地标。' },
+        { en: 'Three buildings are designed as one complex. They read as a single mass at the scale of the city while each works on its own: Block A is offices around a top-lit atrium, Block B is a ten-storey archive with exhibition and reading rooms below, and Block C is a five-storey office building facing the eco car park.', zh: '三栋建筑以综合体的方式设计：在城市尺度上看是一个整体，功能上又各自独立。A座为围绕天光中庭的办公；B座为十层的档案馆，下部是展示与查阅空间；C座为五层办公，主入口面向生态停车场。' },
+        { en: 'A landscape spine runs north to south through the site, and arcades along the ground floor give shelter to people on foot. Lawns and rows of trees along the roads soften traffic noise and give the street a green edge.', zh: '南北贯穿的景观道、首层骑楼与生态停车场串联起整个场地；沿路的草坪与树阵既隔声减噪，也为城市提供了绿色的界面。' }
+      ]
+    },
+    {
+      slug: 'office-interior', cat: 'workplace', year: 2023,
+      name: { en: '9-Town Studio Office', zh: '九城都市办公室室内设计' },
+      loc: { en: 'Moon Bay International Center, Suzhou Industrial Park', zh: '苏州工业园区 月亮湾国际中心' },
+      tag: { en: 'Our own floor: white rooms, coloured boxes, and models everywhere.', zh: '我们自己的一层楼：白色空间、彩色盒子，到处是模型。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      text: [
+        { en: 'The studio\'s own workplace occupies the ninth floor of the Moon Bay International Center. A calm white floor plate is broken up by boxes of saturated colour, orange, yellow, red, green and deep blue, that hold meeting rooms, libraries, phone booths and stores.', zh: '九城都市自己的工作空间位于月亮湾国际中心九楼。安静的白色平面被一组饱和色彩的盒子打破——橙、黄、红、绿与深蓝，里面是会议室、资料库、电话间与储藏。' },
+        { en: 'The coloured volumes do the work of walls without closing the space. Between them, long open studios run to the windows, and a gallery of architectural models doubles as the route through the office.', zh: '彩色体块承担了墙的作用，却没有把空间隔死。它们之间，开敞的工作区一直延伸到窗边，建筑模型的陈列廊同时也是穿过办公室的路径。' },
+        { en: 'As in our buildings, the generous parts are the ones without a fixed use: wide corridors, sofas by the glass, a round window onto the city. They are where a studio of architects actually talks.', zh: '和我们的建筑一样，最慷慨的部分是那些没有固定功能的空间：宽走廊、窗边的沙发、望向城市的圆窗。这些地方，才是一群建筑师真正交谈的地方。' }
+      ]
+    },
+    {
+      slug: 'canli-block', cat: 'culture', year: 2020,
+      name: { en: 'Canli Block, Xushuguan Old Town', zh: '浒墅关古镇蚕里街区' },
+      loc: { en: 'Xushuguan, Suzhou New District', zh: '苏州高新区 浒墅关' },
+      tag: { en: 'A 1926 silkworm-egg farm turned into a neighbourhood living room.', zh: '把百年蚕种场变成社区的客厅。' },
+      text: [
+        { en: 'The block grew from the Dayou Silkworm Egg Farm, founded in 1926 and once the largest private silkworm-egg farm in China. Five of its industrial buildings survive. As the first project of the Xushuguan old-town renewal on the Grand Canal, it set out to protect them and give them back to the community.', zh: '蚕里街区以创建于1926年的大有蚕种场为基地，这里曾是国内规模最大的私营蚕种场，现保存有5栋极具产业特色的厂房。作为大运河浒墅关古镇的先导项目，它在保护产业建筑、发扬蚕桑文化与提供社区服务之间探索平衡。' },
+        { en: 'The design keeps the existing layout and inserts courtyards and lanes between the old buildings, turning a place built for things into a place for people. New buildings are broken into small pitched-roof pieces and wrapped in a white veil of metal mesh, a quiet reference to silk.', zh: '设计尊重现有布局，以庭院与街巷重组公共空间，将以“物”为主的蚕种场转换为以“人”为本的社区场所。新建筑“化整为零”，以坡顶与庭院消解体量，外覆半透明的白色金属纱幔，暗喻淡雅的蚕丝文化。' },
+        { en: 'The old sheds were carefully repaired, with their clever window patterns and weathered walls left visible, and now hold a local history museum, a reading room, cafés and classrooms for residents and children.', zh: '老厂房经过专业的修缮与加固，保留了精妙的开窗方式与斑驳的老墙，内部植入浒关记忆馆、主题书院、休闲餐饮与社区培训空间，成为老镇区社区活力再生的场所。' }
+      ]
+    },
+    {
+      slug: 'xizhu-primary-school', cat: 'education', year: 2019,
+      name: { en: 'Xizhu Experimental Primary School', zh: '苏州科技城西渚实验小学' },
+      loc: { en: 'Science & Technology City, Suzhou New District', zh: '苏州高新区 科技城' },
+      tag: { en: 'An academy of courtyards, each with its own subject.', zh: '书院式的多重院落，每个院子都有自己的主题。' },
+      text: [
+        { en: 'A 48-class primary school on 3.7 hectares in Dongzhu, beside a landscaped canal. The plan borrows the layered courtyards of the Jiangnan academy: an axis for ceremony and shared life, two wings for teaching and for support, and a series of courtyards.', zh: '学校位于东渚镇，用地约3.7公顷，西临景观河道，规模为48班。设计引入江南书院式的多重院落：一条承载公共性与礼仪性的中轴，东西“两翼”分别为教学组团与配套组团，以及一系列主题院落。' },
+        { en: 'The axis runs from the north gate through the forecourt and central court into the main building, which holds the school history room, lecture hall and library. Each courtyard has a theme, science, art, stories, crafts or music, so play and learning share the same space.', zh: '中轴由北入口开始，经校前广场、中心庭院进入主楼，主楼设置校史陈列、报告厅与图书馆。每个院落各有主题——科学、美术、故事、技艺与音乐，将学习与游戏结合起来。' },
+        { en: 'Specialist rooms are stacked above the classrooms rather than housed in separate blocks, so children reach them by stair between lessons and see them every day. With the buildings around each court only three storeys high, every room gets good light and air.', zh: '采用垂直分区：专业教室叠放在普通教室之上，学生课间上下楼即可到达，专业教室也始终在孩子们的视野之内。院子周边建筑只有三层，采光与通风都更好。' }
+      ]
+    },
+    {
+      slug: 'sip-vocational-college', cat: 'education', year: 2011,
+      name: { en: 'Suzhou Industrial Park Institute of Vocational Technology', zh: '苏州工业园区职业技术学院' },
+      loc: { en: 'Dushu Lake, Suzhou Industrial Park', zh: '苏州工业园区 独墅湖' },
+      tag: { en: 'Corridors for chance meetings, sports for performing, a canteen for waiting.', zh: '走道是用来偶遇的，运动是用来表演的，食堂是用来等人的。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      awards: { en: 'China Architecture Design Award (Architectural Creation), Silver (2013)', zh: '首届中国建筑设计奖（建筑创作）银奖（2013）' },
+      text: [
+        { en: 'The campus is split in two. Teaching, workshops, the library, lecture hall and administration sit to the north behind the main entrance; dormitories, the canteen, sports hall and playing fields are to the south. Greenery and water between them both separate and connect the two halves.', zh: '校园分为南北两部分：北部结合若水路主入口布置基础教学、实训、图书馆、报告厅与行政办公；南部为学生宿舍、国际公寓、食堂、风雨球场与运动场；中部的绿化与水面在两大功能区之间承担着分离与共享的双重功能。' },
+        { en: 'A nine-metre-wide passage links north and south at both ground and third-floor level. Since most buildings are five or six storeys, the upper link saves students endless trips up and down, and along the dormitories it doubles as a grandstand over the sports field.', zh: '一条9米宽的通道在一层与三层将南北相连。由于建筑多为五、六层，三层连廊大大减少了上下穿行；在宿舍一侧，它同时也是观看运动场的看台。' },
+        { en: 'The design is a salute to youth. The everyday functions are only the background; the real programme is the energy of student life, woven into the spaces in between: corridors are for chance meetings, sport is for performing, and the canteen is for waiting for someone.', zh: '这是一次关于青春的敬礼与回忆。日常空间的功能性只是背景，大学生活特有的朝气与活力作为空间的“非功能性”被编织进功能之中：走道是用来偶遇的，运动是用来表演的，食堂是用来等人的。' }
+      ]
+    },
+    {
+      slug: 'shengze-arts-center', cat: 'culture', year: 2014,
+      name: { en: 'Shengze Culture & Arts Center', zh: '吴江盛泽文化艺术中心' },
+      loc: { en: 'Shengze, Wujiang, Suzhou', zh: '苏州 吴江 盛泽' },
+      tag: { en: 'A cascade of small houses tumbling out of a stone box.', zh: '一组小房子，从石头盒子里倾泻而出。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      text: [
+        { en: 'A cultural centre for Shengze, the silk town of Wujiang, gathering a library, exhibition rooms and community spaces under one roof.', zh: '这是吴江丝绸重镇盛泽的文化艺术中心，将图书馆、展陈与社区活动空间集合在一个屋檐之下。' },
+        { en: 'The main facade is a long, deep frame of pale stone. Inside it, a run of small pitched-roof "houses" in white and grey steps down in a cascade of terraces and stairs, a reminder of the town\'s gabled roofs set into a single civic building.', zh: '主立面是一个深远的浅色石材框架，框内一组白色与灰色的人字坡顶“小房子”，以层层跌落的平台与台阶倾泻而下——小镇的坡屋顶记忆，被嵌入一座完整的公共建筑之中。' },
+        { en: 'Behind the facade, timber-lined walls of books and display cases run through double-height spaces, and the terraces outside become informal seating for the square in front.', zh: '立面之后，木色的书墙与展柜贯穿通高空间；室外的平台与台阶，则成为面向广场的非正式看台。' }
+      ]
+    },
+    {
+      slug: 'sulun-industrial-block', cat: 'culture', year: 2013,
+      name: { en: 'Sulun Mill Industrial Heritage Block', zh: '苏纶场近代产业街区更新' },
+      loc: { en: 'Panmen, Gusu District, Suzhou', zh: '苏州 姑苏区 盘门' },
+      tag: { en: 'Old dormitories and new brick buildings growing up side by side.', zh: '老宿舍与新建筑并生。' },
+      text: [
+        { en: 'The Sulun Mill was one of Suzhou\'s earliest modern textile factories, beside Panmen gate on the southern edge of the old city. The renewal keeps the mill\'s historic dormitories and workshop structures and weaves new buildings in among them to form a walkable urban block.', zh: '苏纶场是苏州最早的近代纺织工厂之一，位于古城南缘的盘门旁。更新设计保留了老宿舍与车间结构，并在其间编织新建筑，形成一个可以漫步的城市街区。' },
+        { en: 'Along Panmen Road the street front continues the rhythm of the old brick buildings. Behind it, inner lanes, courtyards and a sunken plaza open up at a comfortable human scale, and framed gateways line up views from one courtyard to the next.', zh: '沿盘门路的街景延续了老建筑的砖墙节奏；其后是尺度宜人的内街、街坊内院与下沉式庭院，取景门洞将一个院落的景致引向下一个。' },
+        { en: 'New and old stand side by side rather than one imitating the other. An arcade exposes the structure of the former No. 3 spinning workshop, and the scale shifts gently from the historic buildings to the new ones.', zh: '新旧建筑并生，而非相互模仿：外廊空间展示了原三纺车间的结构，建筑尺度从老建筑自然过渡到新建筑。' }
+      ]
+    },
+    {
+      slug: 'jiangcun-memorial', cat: 'culture', year: 2011,
+      name: { en: 'Fei Xiaotong Jiangcun Memorial', zh: '吴江费孝通江村纪念馆' },
+      loc: { en: 'Kaixiangong Village, Wujiang, Suzhou', zh: '苏州 吴江 开弦弓村（江村）' },
+      tag: { en: 'White rooms on still water for the sociologist of Chinese village life.', zh: '为乡土中国的研究者，在静水上建一组白房子。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      awards: { en: 'Architectural Creation Award, Architectural Society of China (2011) · "Most Beautiful Cultural Building in China" (2014)', zh: '第六届中国建筑学会建筑创作奖（2011）· 第五届“美丽奖”中国最美文化建筑（2014）' },
+      text: [
+        { en: 'Jiangcun is the village where the sociologist Fei Xiaotong did the fieldwork for "Peasant Life in China" in 1936. The memorial to him stands at the edge of the village, among fields and waterways.', zh: '江村（开弦弓村）是社会学家费孝通1936年进行田野调查、写下《江村经济》的地方。纪念馆坐落在村边的田野与水网之间。' },
+        { en: 'The building is a cluster of low white volumes set around a still reflecting pool. Long colonnades, deep overhangs and large round openings frame the water and the village beyond, so the exhibition is always paired with the landscape it describes.', zh: '建筑是一组围绕静水池展开的低矮白色体量。长廊、深远的出挑与大尺度的圆形洞口，框住水面与远处的村庄，让展览始终与它所讲述的乡土风景相伴。' },
+        { en: 'Inside, light falls through slots and rooflights onto bare white walls and stairs. The architecture stays quiet and plain, leaving the story of the village and the man to speak.', zh: '室内，光线从缝隙与天窗洒落在素白的墙面和楼梯上。建筑保持安静与朴素，把空间留给村庄和人物的故事。' }
+      ]
+    },
+    {
+      slug: 'zhongyuan-road-commercial', cat: 'workplace', year: 2007,
+      name: { en: 'Zhongyuan Road Park Commercial Center', zh: '钟园路公园商业中心' },
+      loc: { en: 'Suzhou Industrial Park', zh: '苏州工业园区' },
+      tag: { en: 'Shops under a landscape: the roof is a park.', zh: '屋顶就是公园的商业中心。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      awards: { en: 'World Association of Chinese Architects Academic Award, Gold (2009) · National Excellent Engineering Design Award, Third Prize (2007)', zh: '世界华人建筑师协会学术奖金奖（2009）· 全国优秀工程勘察设计行业奖三等奖（2007）' },
+      text: [
+        { en: 'A neighbourhood shopping centre set inside a park in the Suzhou Industrial Park. Rather than placing a commercial box beside the green space, the design folds the two together.', zh: '这是苏州工业园区一处位于公园之中的社区商业中心。设计没有把商业盒子放在绿地旁边，而是将两者折叠在一起。' },
+        { en: 'Grass-covered roofs slope down to the ground so that people can walk up and over the buildings, while shops line the streets and lanes beneath. Pitched glass halls with deep eaves rise above the planted roofs and look out over a lake.', zh: '覆土的屋面一直坡向地面，人们可以从屋顶上走过；商铺则沿屋面下的街道与巷弄展开。带深远挑檐的坡顶玻璃体量从种植屋面上升起，俯瞰湖面。' },
+        { en: 'Bridges and covered walkways connect the blocks at upper level, giving the centre a second ground in the air and making it as much a place for a walk as for shopping.', zh: '连桥与风雨廊在上层连接各个体量，形成一个“空中地面”，让这里既是购物的地方，也是散步的地方。' }
+      ]
+    },
+    {
+      slug: 'canglang-planning-exhibition', cat: 'culture', year: 2006,
+      name: { en: 'Canglang New Town Planning Exhibition Hall', zh: '苏州沧浪新城规划展示馆' },
+      loc: { en: 'Canglang New Town, Suzhou', zh: '苏州 沧浪新城' },
+      tag: { en: 'A tower, a long wall and a ramp up to a planted roof.', zh: '一座塔、一道长墙、一条通往屋顶绿地的坡道。' },
+      lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
+      awards: { en: 'Weihai International Architecture Design Grand Prix, Bronze (2009) · National Excellent Engineering Design Award, Third Prize (2008)', zh: '第五届中国威海国际建筑设计大奖赛铜奖（2009）· 全国优秀工程勘察设计行业奖三等奖（2008）' },
+      text: [
+        { en: 'One of the studio\'s first public buildings: a hall to show the plans for Canglang New Town while the town itself was still being built around it.', zh: '这是九城都市最早的公共建筑之一：在新城仍在建设之时，用来展示沧浪新城规划的展示馆。' },
+        { en: 'The building is assembled from a few strong pieces in fair-faced concrete and dark stone: a slender tower that marks the site from a distance, a long angled wall, and a planted roof that slopes down to the ground and can be climbed by a ramp.', zh: '建筑由几个强有力的元素组成，材料是清水混凝土与深色石材：远处即可望见的纤细塔楼、一道斜向的长墙，以及坡向地面、可沿坡道登临的种植屋面。' },
+        { en: 'A stair tower of stacked, cantilevered landings turns circulation into an event. Deep openings in the walls frame the surrounding construction sites, so the city in progress becomes part of the exhibition.', zh: '层层悬挑的楼梯间把交通变成一场体验；墙上深深的洞口框住周边的工地，让正在生长的城市也成为展览的一部分。' }
+      ]
+    },
     {
       slug: 'zhengyi-campus', cat: 'education', year: 2025, design: '2021', area: 46409,
       name: { en: 'Suzhou High School, Zhengyi Campus', zh: '苏州中学正谊校区' },
@@ -261,7 +449,7 @@ window.SITE = {
       ]
     },
     {
-      slug: 'feng-menglong-academy', cat: 'culture', year: 2021, design: '2018', area: 1074,
+      slug: 'feng-menglong-academy', cat: 'culture', year: 2018, design: '2018', area: 1074,
       name: { en: 'Feng Menglong Academy', zh: '冯梦龙书院' },
       loc: { en: 'Feng Menglong Village, Xiangcheng, Suzhou', zh: '苏州 相城区 黄埭镇 冯梦龙村' },
       tag: { en: 'Classical on the outside, free on the inside.', zh: '以现代的空间体验演绎古典的审美韵味。' },
@@ -306,7 +494,7 @@ window.SITE = {
       ]
     },
     {
-      slug: 'health-town-pavilion', cat: 'culture', year: 2020, design: '2018', area: 30065,
+      slug: 'health-town-pavilion', cat: 'culture', year: 2019, design: '2018', area: 30065,
       name: { en: 'Suzhou Life & Health Town Reception Hall', zh: '苏州生命健康小镇会客厅' },
       loc: { en: 'Suzhou New District', zh: '苏州高新区' },
       tag: { en: 'Jiangnan roofs, rebuilt in glulam and steel.', zh: '现代胶合木结构打造的钢木复合体系。' },
@@ -362,7 +550,7 @@ window.SITE = {
       ]
     },
     {
-      slug: 'xushuguan-bridges', cat: 'infrastructure', year: 2017, design: '2012', area: 329,
+      slug: 'xushuguan-bridges', cat: 'infrastructure', year: 2018, design: '2012', area: 329,
       name: { en: 'Xushuguan North & South Bridges', zh: '浒墅关南北双桥' },
       loc: { en: 'Xushuguan, Suzhou New District', zh: '苏州高新区 浒墅关' },
       tag: { en: 'Two footbridges that put an old customs town back together.', zh: '连通镇河，重塑关区。' },
@@ -447,7 +635,7 @@ window.SITE = {
       ]
     },
     {
-      slug: 'liangxi-memorial', cat: 'culture', year: 2014, design: '2010–2011', area: 3973,
+      slug: 'liangxi-memorial', cat: 'culture', year: 2015, design: '2010–2011', area: 3973,
       name: { en: 'Liang Xi Memorial Hall', zh: '梁希纪念馆' },
       loc: { en: 'Liang Xi Forest Park, Huzhou, Zhejiang', zh: '浙江 湖州 梁希森林公园' },
       tag: { en: 'A memorial for forgetting.', zh: '为了忘却的纪念。' },
@@ -462,36 +650,44 @@ window.SITE = {
       ]
     },
     {
-      slug: 'ip-office', cat: 'workplace', year: null, area: null,
-      name: { en: 'Jiangsu Centre of the National IP Administration, Administration Building', zh: '国家知识产权局江苏中心行政楼' },
-      loc: { en: 'Science & Technology City, Suzhou', zh: '苏州 科技城' },
-      tag: { en: 'An office lifted clear of the ground.', zh: '被举起来的办公楼。' },
+      slug: 'ip-office', cat: 'workplace', year: 2014,
+      name: { en: 'Jiangsu Centre of the National IP Administration, Office Building', zh: '苏州科技城国家知识产权局苏州中心办公楼' },
+      loc: { en: 'Science & Technology City, Suzhou New District', zh: '苏州高新区 科技城' },
+      tag: { en: 'Two volumes, two skins, one clear address.', zh: '两个体量、两种表皮，一个清晰的地标。' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
-      awards: { en: 'National Excellent Engineering Design Award, Second Prize (2015) · Published in Architectural Journal, 2015/05', zh: '全国优秀工程勘察设计行业奖二等奖（2015）· 发表于《建筑学报》2015年第5期' },
+      materials: { en: 'White aluminium fins, low-iron glass', zh: '白色铝板竖向遮阳、超白玻璃' },
+      awards: { en: 'National Excellent Engineering Design Award, Second Prize (2015)', zh: '全国优秀工程勘察设计行业奖二等奖（2015）' },
       text: [
-        { en: 'The administration building for the patent examination centre in Suzhou\'s Science & Technology City raises its office floors above the landscape on slender columns, leaving the ground open as shared space. A fine white screen of vertical fins wraps the floors above.', zh: '国家知识产权局专利审查协作江苏中心的行政楼位于苏州科技城。办公楼层由纤细的柱列托起，悬于景观之上，地面留给共享空间；上部楼层外包一层细密的白色竖向格栅。' }
+        { en: 'The building sits at the very centre of the office district in the Science & Technology City and is its tallest. The strategy was to make the most of its mass, so that it reads as the heart and the landmark of the whole area.', zh: '办公楼位于科技城整个办公区规划的最中心，也是其中最高的一栋。设计的策略是先强调它的体量感，把它作为整个办公区的灵魂与标志来设计。' },
+        { en: 'Two volumes with different forms and skins slide past each other and enclose the entrance plaza. The multi-purpose hall needs a large span, so it sits outside the main building in a two-storey box of low-iron glass.', zh: '两个不同形态、不同表皮的体量相互穿插，围合出入口广场。需要大跨度的多功能厅被甩在主体之外，放进一个两层高的超白玻璃体块中。' },
+        { en: 'The main building is a six-storey courtyard block wrapped in vertical white aluminium fins that shade the windows. The elevations are clear, strict and rhythmic, in keeping with an institution that examines patents, and the quality lies in the precision of the details.', zh: '主体建筑是一座六层高的四合院，外侧以竖向白色铝板遮阳。立面清晰严谨、富有序列，与专利审查机构的使用性质相吻合；建筑的品质则在于细部与材质的精确。' }
       ]
     },
     {
-      slug: 'yangshan-nursing-home', cat: 'care', year: null, area: null,
+      slug: 'yangshan-nursing-home', cat: 'care', year: 2014, design: '2011–2012', area: 29843,
       name: { en: 'Yangshan Home for the Elderly', zh: '苏州阳山敬老院' },
-      loc: { en: 'Suzhou New District', zh: '苏州高新区' },
+      loc: { en: 'Dayangshan National Forest Park, Suzhou New District', zh: '苏州高新区 大阳山国家森林公园' },
       tag: { en: 'Streets and lanes, indoors.', zh: '把“街”和“巷”放进室内。' },
+      client: { en: 'Xushuguan District Administration, Suzhou New District', zh: '苏州国际高新技术产业开发区浒墅关分区管理委员会' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
-      awards: { en: 'Published in World Architecture Review, 2015/03', zh: '发表于《世界建筑导报》2015年第3期' },
+      team: { en: 'Huang Zhiqiang, Ni Jun, Lu Hongcheng, Qian Hongyi, Shen Chunhua, Zhao Jun', zh: '黄志强、倪骏、陆泓成、钱弘毅、沈春华、赵珺' },
+      awards: { en: 'Suzhou Excellent Engineering Design, First Prize (2016)', zh: '苏州市城乡建设系统优秀勘察设计一等奖（2016）' },
       text: [
-        { en: 'This home for the elderly puts non-functional space first. Thinking about what older residents need physically and emotionally, we moved the emphasis away from private bedrooms and towards the shared spaces that encourage people to meet.', zh: '阳山敬老院是一次以“非功能空间”为优先价值选择的创作实践。结合老人们的生理与心理特点，设计的重点不完全是生活与休息的私密空间，而是转向了鼓励交往的公共空间。' },
-        { en: 'Corridors are widened and junctions enlarged until they work as internal streets and lanes. These, and not the rooms, are the main structure of the building, connecting and organising three layers of courtyards.', zh: '加宽的走道和放大的交通节点构成内置的多重“街”“巷”，以主体的身份连接并组织着三重院落的功能空间。' }
+        { en: 'The home sits at the foot of Dayangshan, in a national forest park, with the mountain behind it. It is a large complex of almost 30,000 m², kept low and broken into white and grey stone volumes with small coloured windows that step along the slope.', zh: '敬老院位于大阳山国家森林公园山脚，背山而建，总建筑面积近3万平方米。建筑保持低矮，化整为零为一组白色与灰色石材的体量，点缀着彩色小窗，顺着山势展开。' },
+        { en: 'It is an experiment in putting non-functional space first. Thinking about how older people live, we moved the emphasis away from private bedrooms and towards the shared spaces that bring residents together.', zh: '这是一次以“非功能空间”为优先价值选择的创作实践。结合老人们的生理与心理特点，设计的重点不完全是生活与休息的私密空间，而是转向了鼓励交往的公共空间。' },
+        { en: 'Corridors are widened and junctions enlarged until they work as internal streets and lanes, lit from above and lined with places to sit. These streets, not the rooms, are the main structure of the building, linking three layers of courtyards.', zh: '加宽的走道与放大的交通节点构成内置的多重“街”“巷”，天光洒落，处处可坐。它们以主体的身份连接并组织着三重院落的功能空间。' }
       ]
     },
     {
-      slug: 'peixian-middle-school', cat: 'education', year: null, area: null,
-      name: { en: 'Peixian Junior Middle School, Wenjing Campus', zh: '沛县初级中学文景校区' },
+      slug: 'peixian-middle-school', cat: 'education', year: 2024, area: 55133,
+      name: { en: 'Peixian Wenjing School', zh: '沛县文景学校' },
       loc: { en: 'Peixian, Xuzhou, Jiangsu', zh: '江苏 徐州 沛县' },
-      tag: { en: 'Coloured volumes tucked under one long roof.', zh: '一道长檐之下，几个带颜色的体块。' },
+      tag: { en: 'A school without a wall, held together by a third-floor gallery.', zh: '一所没有围墙的学校，由三层游廊串起。' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
       text: [
-        { en: 'One of the studio\'s series of school projects exploring what educational space can teach. Shared rooms are expressed as tilted, coloured volumes held between a white base and a deep timber-lined roof.', zh: '九城都市“教育空间的教育意义”系列校园作品之一。公共教学空间被表达为倾斜的彩色体块，嵌在白色基座与深远的木色挑檐之间。' }
+        { en: 'A 48-class school of 55,000 m² in the south-east of Peixian. The main entrance has no wall at all: the plaza to the west is shared with the city, used for drop-off on weekdays and by residents at weekends, while planting and open railings keep children and cars apart.', zh: '学校位于沛县主城区东南，建筑面积5.5万平方米，规模48班。主入口没有围墙：西侧主广场与城市共享，平日是家长接送的场所，周末供居民活动，绿化带与开放式护栏实现人车分流。' },
+        { en: 'A 30-metre-wide waiting area under the overhang gives parents somewhere to sit, watch and talk, and the glazed ground floor shows the life of the school to the street, ending the old habit of parents and children staring at each other through a fence.', zh: '挑檐下30米宽的家长等待区提供了等待、观望与交流的场所；首层玻璃幕墙将校园的活力向外渗透，巧妙化解了传统封闭式校园里家长与学生“隔墙相望”的窘境。' },
+        { en: 'The core of the school is a gallery on the third floor. It links the classroom wings north to south and the hall, library and gym east to west, with no fixed route through it, and ends in a 1,300 m² sky terrace with a stepped, planted amphitheatre for gatherings and play.', zh: '三层游廊是学校非功能空间的核心：南北串联教学单元，东西连接多功能厅、图书馆与风雨操场，没有确定的路径。游廊最南端是一个1300平方米的空中平台，退台绿化与阶梯坐席构成层叠的下沉剧场。' }
       ]
     },
     {
@@ -509,23 +705,27 @@ window.SITE = {
       ]
     },
     {
-      slug: 'yangcheng-lake-studio', cat: 'workplace', year: null, area: null,
-      name: { en: 'Zhang Yingpeng Yangcheng Lake Design Studio', zh: '张应鹏阳澄湖设计工作室' },
+      slug: 'yangcheng-lake-studio', cat: 'workplace', year: 2022,
+      name: { en: 'Zhang Yingpeng Yangcheng Lake Design Studio', zh: '九城都市张应鹏阳澄湖设计工作室' },
       loc: { en: 'Yangcheng Lake, Suzhou', zh: '苏州 阳澄湖' },
-      tag: { en: 'Our own room by the lake.', zh: '我们自己在湖边的房间。' },
+      tag: { en: 'A house by the lake, rebuilt as a place to think.', zh: '湖边的一座房子，被改造成思考的地方。' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
       text: [
-        { en: 'The studio\'s lakeside workspace: white surfaces, one long table, a strip of window framing the reeds, and a wall of red glass in the studio\'s own colour.', zh: '九城都市在湖边的工作室：白色的界面，一张长桌，一条框住芦苇的长窗，还有一面属于九城的红色玻璃。' }
+        { en: 'A lakeside house at Yangcheng Lake reworked as Zhang Yingpeng\'s own design studio, where drawing, meeting, reading and living happen under one roof.', zh: '阳澄湖畔的一座住宅，被改造为张应鹏自己的设计工作室：画图、开会、阅读与生活，都在同一个屋檐下发生。' },
+        { en: 'The interior is pared back to white surfaces, pale timber and large panes of glass that frame the reeds and the water. A single long table anchors the main room, and walls of red and yellow glass give the plain rooms a jolt of colour.', zh: '室内被简化为白色界面、浅色木材与大面积玻璃，玻璃框住芦苇与湖水。一张长桌定下主空间的基调，红色与黄色的玻璃墙为素净的房间带来强烈的色彩。' },
+        { en: 'Outside, timber decks and planted terraces step down towards the lake. At dusk, the house glows among the trees, more a pavilion in the landscape than an office.', zh: '室外，木平台与种植台地向湖面层层跌落。黄昏时分，房子在树丛中透出灯光，与其说是办公室，不如说是风景中的一座亭子。' }
       ]
     },
     {
-      slug: 'huaneng-power-plant', cat: 'infrastructure', year: null, area: null,
+      slug: 'huaneng-power-plant', cat: 'infrastructure', year: 2017,
       name: { en: 'Huaneng Suzhou Gas Turbine Thermal Power Plant', zh: '华能苏州燃机热电厂' },
-      loc: { en: 'Suzhou', zh: '苏州' },
-      tag: { en: 'A power station with a front door.', zh: '一座有“正门”的电厂。' },
+      loc: { en: 'Hengtang, Suzhou New District', zh: '苏州高新区 横塘街道' },
+      tag: { en: 'A power station that is also a public building.', zh: '从“后工业化”到“后工业文化”。' },
       lead: { en: 'Zhang Yingpeng', zh: '张应鹏' },
       text: [
-        { en: 'Industrial buildings are architecture too. At the entrance to the plant, the administration building floats a glazed office block over a reflecting pool, giving a piece of energy infrastructure a calm, civic front.', zh: '工业建筑同样是建筑。厂前区的综合楼将通透的办公体量悬于景观水池之上，为一座能源基础设施带来了沉静的、属于城市的正面。' }
+        { en: 'The plant sits on 6.6 hectares close to the city, between Hengshan hill to the north and the Xujiang canal to the south. The master plan keeps a view corridor open between the hill and the water, and organises the process areas, roads, parking and a visitor route so that work and public tours do not get in each other\'s way.', zh: '电厂位于苏州高新区横塘街道，北靠横山，南临胥江，用地约6.6公顷，紧邻市区。总体规划保留了横山与胥江之间的视觉走廊，并理顺各工艺区、道路、停车与参观流线的关系，使生产与参观教育和谐共处。' },
+        { en: 'The design treats an industrial building as a cultural one. Instead of decorating machinery, it puts the machinery on show, and instead of an anonymous factory it gives the plant a front: the administration building lifts a glazed office block over a reflecting pool at the entrance.', zh: '设计尝试把单纯的工业建筑转换为文化机构：从对机械美学的装饰转向对机械美学的展示，从工业第一的外观转向工业建筑的地域空间特性。厂前区综合楼将通透的办公体量悬于景观水池之上，为电厂带来一个清晰的“正门”。' },
+        { en: 'Behind it, the process buildings share one language of pale panels and concrete frames, with framed openings that let visitors look in. The goal is a plant that takes its environmental and social responsibilities as seriously as its output.', zh: '其后的工艺建筑统一于浅色墙板与混凝土框架的语言，框景洞口让参观者得以看到内部。设计希望电厂像重视产能一样，重视它的环境责任与社会责任。' }
       ]
     }
   ]

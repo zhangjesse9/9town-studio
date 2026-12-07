@@ -266,7 +266,21 @@
       '<section class="quote"><div class="wrap"><blockquote data-r>“' + esc(t(Z.quote)) + '”</blockquote></div></section>' +
       '<section class="wrap cols"><div></div><div class="prose">' + Z.paras.map(function (x) { return '<p data-r>' + esc(t(x)) + '</p>'; }).join('') + '</div></section>' +
       '<section class="wrap">' + rowsList(Z.eduTitle, Z.edu) + rowsList(Z.careerTitle, Z.career) + rowsList(Z.honoursTitle, Z.honours) + rowsList(Z.writingTitle, Z.writing) + '</section>' +
+      partners() +
       '<section class="wrap cta"><a class="big" href="#projects">' + esc(u('allProjects')) + ' ' + arrow() + '</a></section>';
+  }
+
+  function partners() {
+    var PT = S.partners;
+    return '<section class="ptn"><div class="wrap"><h2 class="ptn-h">' + esc(t(PT.title)) + '</h2>' + PT.people.map(function (m) {
+      var works = m.works.map(find).filter(Boolean);
+      return '<article class="ptn-p" data-r><img src="' + src(m.img) + '" alt="' + esc(t(m.name)) + '" loading="lazy">' +
+        '<div><p class="mono kick">(' + esc(t(m.role)) + ')</p><h3>' + esc(t(m.name)) + '</h3><p class="mono ptn-t">' + esc(t(m.titles)) + '</p>' +
+        m.bio.map(function (x) { return '<p class="ptn-b">' + esc(t(x)) + '</p>'; }).join('') +
+        (works.length ? '<p class="mono ptn-w">' + (lang === 'zh' ? '代表作品' : 'Selected work') + '</p><ul>' + works.map(function (p) {
+          return '<li><a href="' + href(p) + '">' + esc(t(p.name)) + ' ' + arrow() + '</a></li>';
+        }).join('') + '</ul>' : '') + '</div></article>';
+    }).join('') + '</div></section>';
   }
 
   function contact() {
