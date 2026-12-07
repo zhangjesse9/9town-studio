@@ -22,6 +22,9 @@
   function nl(s) { return esc(s).replace(/\n/g, '<br>'); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function src(f) { return BASE + f; }
+  function small(f) { return BASE + f.replace(/\.jpg$/, '-s.jpg'); }
+  /* responsive image: 1000px version for small slots, full version for large or sharp screens */
+  function sizes(f, sz) { return ' src="' + small(f) + '" srcset="' + small(f) + ' 1000w, ' + src(f) + ' 2400w" sizes="' + sz + '"'; }
   function cover(p) { return G[p.slug][0]; }
   function find(slug) { for (var i = 0; i < P.length; i++) if (P[i].slug === slug) return P[i]; return null; }
   function area(n) { return n ? n.toLocaleString('en-US') + ' m²' : ''; }
@@ -91,7 +94,7 @@
 
     var hl = ['zhengyi-campus', 'huaqiao-art-sports-center', 'yulin-grottoes', 'xiangcheng-church', 'health-town-pavilion', 'liangxi-memorial'].map(find);
     html += '<section class="hl" id="hl"><div class="hl-bg">' + hl.map(function (p, i) {
-      return '<img loading="lazy" src="' + src(cover(p).f) + '" alt=""' + (i === 0 ? ' class="on"' : '') + '>';
+      return '<img loading="lazy"' + sizes(cover(p).f, '100vw') + ' alt=""' + (i === 0 ? ' class="on"' : '') + '>';
     }).join('') + '</div><div class="wrap"><p class="mono kick">' + (lang === 'zh' ? '（精选作品）' : '(Selected works)') + '</p><ul>' + hl.map(function (p, i) {
       return '<li data-r><a href="' + href(p) + '" data-i="' + i + '" data-cur="' + view() + '"><span class="mono">' + (p.year || '') + '</span><h3>' + esc(t(p.name)) + '</h3><span class="mono hl-c">' + esc(t(S.cats[p.cat])) + '</span></a></li>';
     }).join('') + '</ul><a class="lnk" href="#projects">' + esc(u('allProjects')) + ' <sup class="mono">' + P.length + '</sup> ' + arrow() + '</a></div></section>';
@@ -105,7 +108,7 @@
         return;
       }
       var p = find(slug); k++;
-      html += '<a class="nt" href="' + href(p) + '" data-cur="' + view() + '"><img loading="lazy" src="' + src(cover(p).f) + '" alt="' + esc(t(p.name)) + '">' +
+      html += '<a class="nt" href="' + href(p) + '" data-cur="' + view() + '"><img loading="lazy"' + sizes(cover(p).f, '(max-width: 760px) 33vw, 30vw') + ' alt="' + esc(t(p.name)) + '">' +
         '<div><h3>' + esc(t(p.name)) + '</h3><p class="mono">' + esc(t(p.loc)) + '</p></div></a>';
     });
     html += '</div></section>';
@@ -180,7 +183,7 @@
       html = '<div class="grid">' + list.map(function (p, i) {
         var c = cover(p), s = SPAN[i % SPAN.length];
         return '<a class="tile s' + s + '" href="' + href(p) + '" data-cur="' + view() + '" style="animation-delay:' + (i * 45) + 'ms">' +
-          '<div class="tile-i"><img loading="lazy" src="' + src(c.f) + '" alt="' + esc(t(p.name)) + '">' +
+          '<div class="tile-i"><img loading="lazy"' + sizes(c.f, '(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 58vw') + ' alt="' + esc(t(p.name)) + '">' +
           '<span class="tile-n mono">' + pad(P.indexOf(p) + 1) + '</span>' +
           '<div class="tile-o"><p>' + esc(t(p.tag)) + '</p></div></div>' +
           '<div class="tile-t"><h3>' + esc(t(p.name)) + '</h3><p class="mono">' + esc(t(S.cats[p.cat])) + (p.year ? ' — ' + p.year : '') + '</p></div></a>';
@@ -188,7 +191,7 @@
     } else {
       html = '<div class="rows"><div class="row row-h mono"><span>No.</span><span>' + esc(u('name')) + '</span><span>' + esc(u('type')) + '</span><span>' + esc(u('location')) + '</span><span>' + esc(u('year')) + '</span><span>' + esc(u('area')) + '</span></div>' +
         list.map(function (p, i) {
-          return '<a class="row" href="' + href(p) + '" data-img="' + src(cover(p).f) + '" style="animation-delay:' + (i * 25) + 'ms">' +
+          return '<a class="row" href="' + href(p) + '" data-img="' + small(cover(p).f) + '" style="animation-delay:' + (i * 25) + 'ms">' +
             '<span class="mono">' + pad(P.indexOf(p) + 1) + '</span><span class="row-n">' + esc(t(p.name)) + '</span><span class="mono">' + esc(t(S.cats[p.cat])) + '</span><span class="mono">' + esc(t(p.loc)) + '</span><span class="mono">' + (p.year || '—') + '</span><span class="mono">' + (area(p.area) || '—') + '</span></a>';
         }).join('') + '</div>';
     }
@@ -220,7 +223,7 @@
     if (imgs.length > 1) {
       var rest = imgs.slice(1), i = 0, wantFull = true, g = '';
       var fig = function (m, n, cls) {
-        return '<figure class="' + cls + '" data-r><img loading="lazy" src="' + src(m.f) + '" width="' + m.w + '" height="' + m.h + '" alt="' + esc(t(m)) + '" data-lb="' + (n + 1) + '" data-cur="+"><figcaption class="mono">' + pad(n + 1) + (t(m) ? ' — ' + esc(t(m)) : '') + '</figcaption></figure>';
+        return '<figure class="' + cls + '" data-r><img loading="lazy"' + sizes(m.f, cls === 'half' ? '(max-width: 560px) 100vw, 50vw' : '100vw') + ' width="' + m.w + '" height="' + m.h + '" alt="' + esc(t(m)) + '" data-lb="' + (n + 1) + '" data-cur="+"><figcaption class="mono">' + pad(n + 1) + (t(m) ? ' — ' + esc(t(m)) : '') + '</figcaption></figure>';
       };
       while (i < rest.length) {
         var m = rest[i], land = m.w / m.h >= 1.25;
@@ -230,7 +233,7 @@
       }
       html += '<section class="pgal">' + g + '</section>';
     }
-    html += '<a class="pnext" href="' + href(nx) + '" data-cur="' + (lang === 'zh' ? '下一个' : 'Next') + '"><img loading="lazy" src="' + src(cover(nx).f) + '" alt=""><div class="wrap"><span class="mono">' + esc(u('next')) + ' — ' + pad(P.indexOf(nx) + 1) + '</span><h2>' + esc(t(nx.name)) + ' ' + arrow() + '</h2></div></a>';
+    html += '<a class="pnext" href="' + href(nx) + '" data-cur="' + (lang === 'zh' ? '下一个' : 'Next') + '"><img loading="lazy"' + sizes(cover(nx).f, '100vw') + ' alt=""><div class="wrap"><span class="mono">' + esc(u('next')) + ' — ' + pad(P.indexOf(nx) + 1) + '</span><h2>' + esc(t(nx.name)) + ' ' + arrow() + '</h2></div></a>';
     app.innerHTML = html;
     app.setAttribute('data-slug', slug);
   }
