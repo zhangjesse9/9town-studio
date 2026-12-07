@@ -284,19 +284,79 @@
   }
 
   function contact() {
-    var F = S.firm, C = S.contact;
-    app.innerHTML = '<section class="wrap page-h"><p class="mono kick">(' + esc(u('contact')) + ')</p><h1 class="h-xl">' + split(t(C.title)) + '</h1></section>' +
-      '<section class="wrap ct"><p class="big ct-mail" id="mail">' + F.email + '</p><button class="copy mono" id="copy" type="button">' + (lang === 'zh' ? '复制邮箱' : 'Copy address') + '</button><p class="ct-n">' + esc(t(C.note)) + '</p>' +
-      '<div class="ct-g" data-r>' +
-      '<div><h4>' + esc(u('address')) + '</h4><p>' + esc(t(F.full)) + '<br>' + nl(t(F.address)) + '</p></div>' +
-      '<div><h4>' + esc(u('tel')) + '</h4><p class="mono">' + F.tel + '</p><h4>' + esc(u('fax')) + '</h4><p class="mono">' + F.fax + '</p></div>' +
-      '<div><h4>' + esc(u('offices')) + '</h4><p>' + esc(t(F.offices)) + '</p><p class="mono">' + (lang === 'zh' ? '苏州时间 ' : 'Suzhou ') + '<span class="js-clock">' + clock() + '</span></p></div>' +
+    var F = S.firm, C = S.contact, L = C.fields;
+    var mapUrl = 'https://uri.amap.com/search?keyword=' + encodeURIComponent('苏州工业园区月亮湾国际中心');
+    function field(id, key, type, req, extra) {
+      return '<div class="fm-f' + (extra || '') + '"><label for="' + id + '">' + esc(t(L[key])) + (req ? '<i>*</i>' : '') + '</label>' +
+        (type === 'textarea'
+          ? '<textarea id="' + id + '" name="' + key + '" rows="6" maxlength="400"' + (req ? ' required' : '') + '></textarea><span class="fm-c mono"><b id="ct-count">0</b> / 400</span>'
+          : type === 'select'
+            ? '<select id="' + id + '" name="' + key + '" required><option value="">' + (lang === 'zh' ? '请选择' : 'Please select') + '</option>' +
+              C.types.map(function (o) { return '<option>' + esc(t(o)) + '</option>'; }).join('') + '</select>'
+            : '<input id="' + id + '" name="' + key + '" type="' + type + '"' + (req ? ' required' : '') + ' autocomplete="' + ({ name: 'name', email: 'email', phone: 'tel', org: 'organization' })[key] + '">') +
+        '<span class="fm-e" aria-live="polite"></span></div>';
+    }
+    app.innerHTML =
+      '<section class="wrap page-h"><p class="mono kick">(' + esc(u('contact')) + ')</p><h1 class="h-xl">' + split(t(C.title)) + '</h1>' +
+      '<p class="ct-intro">' + esc(t(C.intro)) + '</p></section>' +
+      '<section class="wrap ct2">' +
+        '<div class="ct-form"><h2>' + esc(t(C.formTitle)) + '</h2><p class="ct-n">' + esc(t(C.formNote)) + '</p>' +
+        '<form id="ct-form" novalidate>' +
+          '<div class="fm-row">' + field('ct-name', 'name', 'text', true) + field('ct-org', 'org', 'text', false) + '</div>' +
+          '<div class="fm-row">' + field('ct-email', 'email', 'email', true) + field('ct-phone', 'phone', 'tel', true) + '</div>' +
+          field('ct-type', 'type', 'select', true) +
+          field('ct-msg', 'message', 'textarea', true) +
+          '<div class="fm-f fm-ck"><label class="ck"><input id="ct-consent" type="checkbox" name="consent"><span>' + esc(t(L.consent)) + '</span></label><span class="fm-e" aria-live="polite"></span></div>' +
+          '<div class="fm-act"><button type="submit" class="fm-btn">' + esc(t(L.submit)) + ' ' + arrow() + '</button><span class="mono fm-req"><i>*</i> ' + esc(t(L.required)) + '</span></div>' +
+          '<p class="fm-ok" id="ct-ok" hidden>' + esc(t(C.sent)) + '</p>' +
+        '</form></div>' +
+        '<aside class="ct-side">' +
+          '<h2>' + esc(t(C.channelsTitle)) + '</h2>' +
+          C.channels.map(function (c) {
+            return '<div class="ch"><h3>' + esc(t(c.t)) + '</h3><p>' + esc(t(c.d)) + '</p><p class="mono ch-m">' + F.email + '</p></div>';
+          }).join('') +
+        '</aside>' +
+      '</section>' +
+      '<section class="wrap ct-loc"><h2>' + esc(t(C.officesTitle)) + '</h2><div class="loc-g">' +
+        '<div class="loc"><h3>' + esc(t(C.suzhou)) + '</h3><p>' + esc(t(F.full)) + '<br>' + nl(t(F.address)) + '</p>' +
+          '<dl class="mono"><div><dt>' + esc(u('tel')) + '</dt><dd>' + F.tel + '</dd></div><div><dt>' + esc(u('fax')) + '</dt><dd>' + F.fax + '</dd></div>' +
+          '<div><dt>' + esc(u('email')) + '</dt><dd>' + F.email + '</dd></div><div><dt>' + (lang === 'zh' ? '办公时间' : 'Hours') + '</dt><dd>' + esc(t(C.hours)) + '</dd></div>' +
+          '<div><dt>' + (lang === 'zh' ? '当地时间' : 'Local time') + '</dt><dd class="js-clock">' + clock() + '</dd></div></dl>' +
+          '<a class="lnk" href="' + mapUrl + '" target="_blank" rel="noopener">' + esc(t(C.map)) + ' ' + arrow() + '</a></div>' +
+        '<div class="loc"><h3>' + esc(t(C.shanghai)) + '</h3><p>' + esc(t(C.shanghaiNote)) + '</p></div>' +
       '</div></section>' +
-      '<section class="banner" data-r><img src="' + src('zhengyi-campus-01.jpg') + '" alt=""></section>';
-    document.getElementById('copy').addEventListener('click', function () {
-      var b = this, done = function () { b.textContent = lang === 'zh' ? '已复制' : 'Copied'; };
-      var sel = function () { var r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); };
-      try { navigator.clipboard.writeText(F.email).then(done, sel); } catch (e) { sel(); }
+      '<section class="banner" data-r><img src="' + src('studio-office.jpg') + '" alt=""></section>';
+
+    var form = document.getElementById('ct-form'), msg = document.getElementById('ct-msg');
+    msg.addEventListener('input', function () { document.getElementById('ct-count').textContent = msg.value.length; });
+    function setErr(el, text) {
+      var box = el.closest('.fm-f'); box.classList.toggle('bad', !!text);
+      box.querySelector('.fm-e').textContent = text || '';
+    }
+    function check(el) {
+      var v = (el.value || '').trim(), E = C.errors;
+      if (el.type === 'checkbox') return setErr(el, el.checked ? '' : t(E.consent)), el.checked;
+      if (el.required && !v) return setErr(el, t(E.required)), false;
+      if (el.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return setErr(el, t(E.email)), false;
+      if (el.type === 'tel' && v && !/^[+\d][\d\s()-]{5,}$/.test(v)) return setErr(el, t(E.phone)), false;
+      setErr(el, ''); return true;
+    }
+    [].forEach.call(form.querySelectorAll('input, select, textarea'), function (el) {
+      el.addEventListener('blur', function () { if (el.value || el.closest('.fm-f').classList.contains('bad')) check(el); });
+      el.addEventListener('change', function () { if (el.closest('.fm-f').classList.contains('bad')) check(el); });
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var els = form.querySelectorAll('input, select, textarea'), ok = true, first = null;
+      [].forEach.call(els, function (el) { if (!check(el)) { ok = false; first = first || el; } });
+      if (!ok) { first.focus(); return; }
+      var g = function (id) { return document.getElementById(id).value.trim(); };
+      var subject = '[' + g('ct-type') + '] ' + g('ct-name') + (g('ct-org') ? ' / ' + g('ct-org') : '');
+      var body = [L.name, L.org, L.email, L.phone, L.type].map(function (k, i) {
+        return t(k) + ': ' + [g('ct-name'), g('ct-org'), g('ct-email'), g('ct-phone'), g('ct-type')][i];
+      }).join('\n') + '\n\n' + g('ct-msg');
+      document.getElementById('ct-ok').hidden = false;
+      window.location.href = 'mailto:' + F.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
 

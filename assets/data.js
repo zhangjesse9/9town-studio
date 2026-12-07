@@ -216,12 +216,63 @@ window.SITE = {
     ]
   },
   contact: {
-    title: { en: 'Come and find us.', zh: '欢迎来找我们。' },
-    note: {
-      en: 'For new projects, press and lectures, write to us. We read everything.',
-      zh: '项目合作、媒体采访与讲座邀约，欢迎来信。每一封我们都会看。'
-    }
+    title: { en: 'Contact Us', zh: '联系我们' },
+    intro: {
+      en: 'For enquiries about new commissions, collaborations, press or academic exchange, please contact us through the form below or the relevant channel. We aim to respond within five working days.',
+      zh: '如需洽谈项目委托、设计合作、媒体采访或学术交流，请通过下方表单或相应渠道与我们联系。我们将在五个工作日内回复。'
+    },
+    formTitle: { en: 'Send an Enquiry', zh: '在线咨询' },
+    formNote: {
+      en: 'Please complete the form below and we will get back to you.',
+      zh: '请填写以下信息，我们会尽快与您联系。'
+    },
+    fields: {
+      name: { en: 'Full Name', zh: '姓名' },
+      org: { en: 'Organisation', zh: '单位 / 机构' },
+      email: { en: 'Email Address', zh: '电子邮箱' },
+      phone: { en: 'Phone Number', zh: '联系电话' },
+      type: { en: 'Nature of Enquiry', zh: '咨询类别' },
+      message: { en: 'Your Enquiry', zh: '咨询内容' },
+      consent: {
+        en: 'I agree that 9-Town Studio may use the information provided to respond to this enquiry.',
+        zh: '我同意九城都市使用以上信息回复本次咨询。'
+      },
+      submit: { en: 'Submit', zh: '提交' },
+      required: { en: 'Required fields', zh: '必填项' }
+    },
+    types: [
+      { en: 'New project / commission', zh: '项目委托' },
+      { en: 'Design collaboration', zh: '设计合作' },
+      { en: 'Press & media', zh: '媒体采访' },
+      { en: 'Lectures & academic exchange', zh: '讲座与学术交流' },
+      { en: 'Careers', zh: '人才招聘' },
+      { en: 'Other', zh: '其他' }
+    ],
+    errors: {
+      required: { en: 'This field is required.', zh: '此项为必填。' },
+      email: { en: 'Please enter a valid email address.', zh: '请输入有效的电子邮箱。' },
+      phone: { en: 'Please enter a valid phone number.', zh: '请输入有效的联系电话。' },
+      consent: { en: 'Please confirm before submitting.', zh: '请勾选同意后再提交。' }
+    },
+    sent: {
+      en: 'Thank you. Your email application will open with your enquiry ready to send. If it does not open, please write to us directly at the address below.',
+      zh: '感谢您的来信。您的邮件程序将自动打开并填好咨询内容，确认后发送即可。如未自动打开，请直接发送邮件至下方地址。'
+    },
+    channelsTitle: { en: 'Enquiries', zh: '联络渠道' },
+    channels: [
+      { t: { en: 'New Business', zh: '项目委托' }, d: { en: 'To discuss a new project, a competition or a design collaboration, please contact our project development team.', zh: '如需洽谈新项目、设计竞赛或设计合作，请联系我们的项目拓展部门。' } },
+      { t: { en: 'Press & Media', zh: '媒体与出版' }, d: { en: 'For interviews, publication requests and image enquiries, please contact our communications team.', zh: '采访、出版及图片使用等事宜，请联系我们的品牌与传播部门。' } },
+      { t: { en: 'Academic & Lectures', zh: '学术与讲座' }, d: { en: 'For lectures, juries, exhibitions and academic exchange with our principals, please get in touch.', zh: '主持建筑师讲座、评图、展览及学术交流邀约，欢迎与我们联系。' } },
+      { t: { en: 'Careers', zh: '加入我们' }, d: { en: 'We welcome applications from architects, interior designers and landscape designers. Please send a CV and portfolio (PDF, under 20 MB).', zh: '我们欢迎建筑、室内与景观专业人才加入。请发送个人简历与作品集（PDF格式，20MB以内）。' } }
+    ],
+    officesTitle: { en: 'Our Locations', zh: '办公地点' },
+    suzhou: { en: 'Suzhou Studio (Headquarters)', zh: '苏州总部' },
+    shanghai: { en: 'Shanghai Studio', zh: '上海分部' },
+    shanghaiNote: { en: 'Please contact the Suzhou studio for enquiries.', zh: '相关事宜请联系苏州总部。' },
+    map: { en: 'View on map', zh: '查看地图' },
+    hours: { en: 'Monday to Friday, 9:00–18:00 (UTC+8)', zh: '周一至周五 9:00–18:00' }
   },
+
 
   /* Lead and team names */
   people: {
