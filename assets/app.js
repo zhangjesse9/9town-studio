@@ -539,17 +539,4 @@
   window.addEventListener('hashchange', navigate);
   window.addEventListener('scroll', onScroll, { passive: true });
   render(true);
-
-  /* intro: nine squares, then the page */
-  var intro = document.getElementById('intro');
-  if (intro) {
-    var seen = false;
-    try { seen = sessionStorage.getItem('intro') === '1'; sessionStorage.setItem('intro', '1'); } catch (e) { /* ignore */ }
-    if (seen || reduce) intro.remove();
-    else {
-      intro.classList.add('go');
-      setTimeout(function () { intro.classList.add('done'); }, 1500);
-      setTimeout(function () { intro.remove(); }, 2300);
-    }
-  }
 })();
