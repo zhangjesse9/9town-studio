@@ -103,7 +103,7 @@ a:hover .arr { transform: translateX(.25em); }
 .menu p { color: var(--mute); line-height: 1.7; }
 
 /* ---------- hero ---------- */
-.hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; background: var(--bg); color: var(--white); overflow: hidden; }
+.hero { touch-action: pan-y; position: relative; height: 100vh; height: 100svh; min-height: 560px; background: var(--bg); color: var(--white); overflow: hidden; }
 .slide { position: absolute; inset: 0; z-index: 0; visibility: hidden; }
 .slide div { position: absolute; inset: 0; background-size: cover; background-position: center; }
 .slide.was { visibility: visible; z-index: 1; }

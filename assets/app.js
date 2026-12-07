@@ -137,6 +137,15 @@
       document.getElementById('heroN').textContent = pad(cur + 1);
     }
     function start() { clearInterval(heroTimer); heroTimer = setInterval(function () { go(cur + 1); }, 6500); }
+    /* swipe left or right on touch screens to change slide; vertical scrolling is left alone */
+    var tx = null, ty = 0;
+    hero.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+    hero.addEventListener('touchend', function (e) {
+      if (tx === null) return;
+      var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+      tx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) { go(cur + (dx < 0 ? 1 : -1)); start(); }
+    }, { passive: true });
     hero.querySelector('.hero-dots').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       go(+b.getAttribute('data-i')); start();

@@ -64,7 +64,7 @@ window.SITE = {
   },
 
   home: {
-    heroSlugs: ['zhengyi-campus', 'xiangcheng-church', 'huaqiao-art-sports-center', 'yulin-grottoes', 'health-town-pavilion'],
+    heroSlugs: ['yulin-grottoes', 'zhengyi-campus', 'xiangcheng-church', 'huaqiao-art-sports-center', 'health-town-pavilion'],
     nineSlugs: ['shangyu-kindergarten', 'crab-culture-pavilion', 'gaoyou-experimental-school', 'taihu-cloud-valley', null, 'xushuguan-bridges', 'feng-menglong-academy', 'jinling-affiliated-schools', 'kunshan-archives'],
     statement: {
       en: 'The value of a building is proportional to its <em>non-functional</em> space.',
