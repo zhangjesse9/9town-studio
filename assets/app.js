@@ -272,7 +272,7 @@
   }
 
   function studioGallery() {
-    var D = S.studio, imgs = (G['office-interior'] || []).filter(function (x, i) { return [1, 2, 3, 4, 6, 8].indexOf(i) !== -1; });
+    var D = S.studio, all = G['office-interior'] || [], imgs = [4, 2, 3, 6, 8, 9].map(function (i) { return all[i]; }).filter(Boolean);
     if (!imgs.length) return '';
     return '<section class="wrap sg"><header class="sg-h" data-r><h2>' + esc(t(D.galleryTitle)) + '</h2><p class="mono">' + esc(t(D.galleryNote)) + '</p></header>' +
       '<div class="sg-g">' + imgs.map(function (m, i) {
