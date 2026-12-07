@@ -96,8 +96,6 @@
       return '<li data-r><a href="' + href(p) + '" data-i="' + i + '" data-cur="' + view() + '"><span class="mono">' + (p.year || '') + '</span><h3>' + esc(t(p.name)) + '</h3><span class="mono hl-c">' + esc(t(S.cats[p.cat])) + '</span></a></li>';
     }).join('') + '</ul><a class="lnk" href="#projects">' + esc(u('allProjects')) + ' <sup class="mono">' + P.length + '</sup> ' + arrow() + '</a></div></section>';
 
-    var words = t(H.marquee).map(function (w) { return '<span>' + esc(w) + '</span><b></b>'; }).join('');
-    html += '<div class="marquee" aria-hidden="true"><div>' + words + words + words + words + '</div></div>';
 
     html += '<section class="wrap nine-sec"><header class="sec-h" data-r><h2>' + esc(u('selected')) + '</h2></header><div class="ninegrid">';
     var k = 0;

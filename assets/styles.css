@@ -153,12 +153,6 @@ a:hover .arr { transform: translateX(.25em); }
 .hl ul a:hover { opacity: 1; padding-left: clamp(10px, 2vw, 36px); }
 .hl .lnk { margin-top: clamp(32px, 4vw, 56px); }
 
-.marquee { overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: clamp(18px, 2.4vw, 36px) 0; white-space: nowrap; }
-.marquee > div { display: inline-flex; align-items: center; animation: slide 60s linear infinite; }
-.marquee span { font: 500 clamp(28px, 5vw, 88px)/1.1 var(--display); letter-spacing: -0.04em; padding: 0 clamp(20px, 3vw, 48px); }
-html[lang^="zh"] .marquee span { letter-spacing: 0; }
-.marquee b { width: clamp(12px, 1.6vw, 26px); height: clamp(12px, 1.6vw, 26px); background: var(--red); flex: none; }
-@keyframes slide { to { transform: translateX(-50%); } }
 
 .sec-h { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(24px, 3vw, 48px); }
 .sec-h h2 { font-size: clamp(36px, 6.4vw, 112px); }
@@ -388,6 +382,5 @@ h4 { font: 400 11px/1.4 var(--monof); letter-spacing: .06em; text-transform: upp
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
-  .marquee > div { animation: none; }
   .intro, .cur { display: none; }
 }

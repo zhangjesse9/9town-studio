@@ -73,10 +73,6 @@ window.SITE = {
     intro: {
       en: 'We are an architecture and urban design practice founded in Suzhou in 2002. We design schools, museums, memorials, workplaces and the leftover pieces of cities, and we care most about the parts nobody asked for: the corridor that is a little too wide, the stair you can sit on, the courtyard with no programme at all.',
       zh: '九城都市2002年成立于苏州，从事城市设计与建筑设计。我们设计学校、展馆、纪念馆、办公园区，也设计城市里被遗忘的角落。我们最在意那些任务书上没有写的部分：一条略微偏宽的走廊，一段可以坐下来的楼梯，一个什么功能都没有的院子。'
-    },
-    marquee: {
-      en: ['Corridors are for chance encounters', 'Sports are for performing', 'The canteen is for waiting for someone'],
-      zh: ['走道是用来偶遇的', '运动是用来表演的', '食堂是用来等人的']
     }
   },
 
