@@ -1,0 +1,10 @@
+=== slide1.xml
+
+张应鹏，九城都市建筑设计有限公司总建筑师，东南大学兼职教授、浙江大学兼职教授、华中科技大学兼职教授，江苏省设计大师。
+其作品多次荣获中国建筑学会建筑银奖、全国优秀工程勘察设计行业奖一等奖、威海国际建筑大奖赛银奖、江苏省优秀工程设计一等奖、上海国际青年建筑师作品展一等奖等。先后出版了编著与译著7本，在《建筑学报》、《世界建筑》、《建筑师》、《时代建筑》、《新建筑》、《世界建筑导报》、《室内设计师》、《城市建筑》、《城市、环境、设计》等业内核心期刊及相关建筑杂志上发表学术论文80余篇。
+
+=== slide2.xml
+
+Zhang Yingpeng，Master Architect of Jiangsu Province，Chief Architect of 9 Town Studio，Adjunct Professor of Southeast Univ., Zhejiang Univ. and Huazhong Univ. of Science and Technology,  Executive Committee of“The Contemporary Chinese Architectural Forum”.
+Zhang Yingpeng won many international and domestic architecture awards, such as Creation Award by ASC, National Excellent Design by CECA, and Excellent Design Award by WACA. He has published 7 monographs and translated books. We have also published 50 and more research papers and articles in &lt; Architectural Journal&gt;,&lt;World Architecture&gt;,&lt;Time Architecture&gt;,&lt;New Architecture&gt;,&lt; Architectural Worlds &gt;,&lt; Art &amp; Design &gt;,&lt;Interior&gt;,&lt;Huazhong Architecture&gt;,&lt; Urbanism and Architecture &gt;,etc.  此段翻译需要修改，因为上一页的中文有增减变化了
+
