@@ -394,6 +394,7 @@
   /* ---------- router ---------- */
   function parse() {
     var h = location.hash.replace(/^#\/?/, '');
+    if (!h && window.INITIAL_ROUTE) h = window.INITIAL_ROUTE;
     if (h.indexOf('project/') === 0) h = 'p-' + h.slice(8);
     if (!h || h === 'home') return { route: 'home', arg: '' };
     if (h.slice(0, 2) === 'p-') return { route: 'project', arg: h.slice(2) };
@@ -414,7 +415,7 @@
     else if (r.route === 'zhang-yingpeng') { person(); title = t(S.person.name); }
     else if (r.route === 'contact') { contact(); title = u('contact'); }
     else missing();
-    document.title = (title ? title + ' — ' : '') + (lang === 'zh' ? '九城都市 9-Town Studio' : '9-Town Studio 九城都市');
+    document.title = title ? title + (lang === 'zh' ? ' | 九城都市 9-Town Studio' : ' | 9-Town Studio 九城都市') : (lang === 'zh' ? '九城都市建筑设计有限公司 | 9-Town Studio' : '9-Town Studio | 九城都市建筑设计有限公司');
     document.body.className = 'r-' + r.route + (r.route === 'home' || (r.route === 'project' && find(r.arg)) ? ' has-hero' : '');
     if (!keepScroll) window.scrollTo(0, 0);
     observe();

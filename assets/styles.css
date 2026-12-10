@@ -441,3 +441,10 @@ h4 { font: 400 11px/1.4 var(--monof); letter-spacing: .06em; text-transform: upp
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
   .cur { display: none; }
 }
+
+/* plain-HTML copy of each page for search engines; the app replaces it when JavaScript runs */
+.js .seo { display: none; }
+.seo { padding: 120px var(--gl) 60px; max-width: 900px; }
+.seo h1 { font-size: 40px; margin-bottom: 20px; }
+.seo p, .seo li { margin-bottom: 10px; opacity: .85; }
+.seo img { max-width: 100%; height: auto; }
