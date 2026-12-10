@@ -60,7 +60,16 @@ window.SITE = {
     tel: '+86 512 6256 4999',
     fax: '+86 512 6256 4199',
     email: '9town-studio@163.com',
-    offices: { en: 'Suzhou · Shanghai', zh: '苏州 · 上海' }
+    offices: { en: 'Suzhou · Shanghai', zh: '苏州 · 上海' },
+    shanghai: {
+      address: {
+        en: 'Room 603, Haishanghai New Town, 950 Dalian Road,\nYangpu District, Shanghai 200092, China',
+        zh: '上海市杨浦区大连路950号\n海上海新城603室　200092'
+      },
+      tel: '+86 21 6562 1999',
+      fax: '+86 21 6562 1999 ext. 999',
+      email: '9town-studio@vip.sina.com'
+    }
   },
 
   home: {
@@ -271,7 +280,6 @@ window.SITE = {
     officesTitle: { en: 'Our Locations', zh: '办公地点' },
     suzhou: { en: 'Suzhou Studio (Headquarters)', zh: '苏州总部' },
     shanghai: { en: 'Shanghai Studio', zh: '上海分部' },
-    shanghaiNote: { en: 'Please contact the Suzhou studio for enquiries.', zh: '相关事宜请联系苏州总部。' },
     map: { en: 'View on map', zh: '查看地图' },
     hours: { en: 'Monday to Friday, 9:00–18:00 (UTC+8)', zh: '周一至周五 9:00–18:00' }
   },

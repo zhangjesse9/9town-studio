@@ -59,8 +59,8 @@
     document.getElementById('ftr').innerHTML =
       '<div class="wrap ftr-in">' +
         '<div class="ftr-a"><img src="' + src('logo-red.png') + '" alt="九城都市 9-Town Studio" width="570" height="187"><p>' + esc(t(S.firm.full)) + '</p></div>' +
-        '<div><h4>' + esc(u('address')) + '</h4><p>' + nl(t(S.firm.address)) + '</p></div>' +
-        '<div><h4>' + esc(u('contact')) + '</h4><p>' + S.firm.email + '<br>' + S.firm.tel + '</p></div>' +
+        '<div><h4>' + esc(t(S.contact.suzhou)) + '</h4><p>' + nl(t(S.firm.address)) + '<br>' + S.firm.tel + '<br>' + S.firm.email + '</p></div>' +
+        '<div><h4>' + esc(t(S.contact.shanghai)) + '</h4><p>' + nl(t(S.firm.shanghai.address)) + '<br>' + S.firm.shanghai.tel + '<br>' + S.firm.shanghai.email + '</p></div>' +
         '<div><h4>' + esc(u('offices')) + '</h4><p>' + esc(t(S.firm.offices)) + '<br><span class="mono">' + (lang === 'zh' ? '苏州时间 ' : 'Suzhou ') + '<span class="js-clock">' + clock() + '</span></span></p></div>' +
       '</div>' +
       '<a class="ftr-w" href="#home" aria-label="9-Town Studio"><span>9-TOWN</span><span>STUDIO</span></a>' +
@@ -309,6 +309,7 @@
   function contact() {
     var F = S.firm, C = S.contact, L = C.fields;
     var mapUrl = 'https://uri.amap.com/search?keyword=' + encodeURIComponent('苏州工业园区月亮湾国际中心');
+    var SH = F.shanghai, mapUrlSH = 'https://uri.amap.com/search?keyword=' + encodeURIComponent('上海杨浦区大连路950号海上海新城');
     function field(id, key, type, req, extra) {
       return '<div class="fm-f' + (extra || '') + '"><label for="' + id + '">' + esc(t(L[key])) + (req ? '<i>*</i>' : '') + '</label>' +
         (type === 'textarea'
@@ -346,7 +347,10 @@
           '<div><dt>' + esc(u('email')) + '</dt><dd>' + F.email + '</dd></div><div><dt>' + (lang === 'zh' ? '办公时间' : 'Hours') + '</dt><dd>' + esc(t(C.hours)) + '</dd></div>' +
           '<div><dt>' + (lang === 'zh' ? '当地时间' : 'Local time') + '</dt><dd class="js-clock">' + clock() + '</dd></div></dl>' +
           '<a class="lnk" href="' + mapUrl + '" target="_blank" rel="noopener">' + esc(t(C.map)) + ' ' + arrow() + '</a></div>' +
-        '<div class="loc"><h3>' + esc(t(C.shanghai)) + '</h3><p>' + esc(t(C.shanghaiNote)) + '</p></div>' +
+        '<div class="loc"><h3>' + esc(t(C.shanghai)) + '</h3><p>' + esc(t(F.full)) + '<br>' + nl(t(SH.address)) + '</p>' +
+          '<dl class="mono"><div><dt>' + esc(u('tel')) + '</dt><dd>' + SH.tel + '</dd></div><div><dt>' + esc(u('fax')) + '</dt><dd>' + SH.fax + '</dd></div>' +
+          '<div><dt>' + esc(u('email')) + '</dt><dd>' + SH.email + '</dd></div><div><dt>' + (lang === 'zh' ? '办公时间' : 'Hours') + '</dt><dd>' + esc(t(C.hours)) + '</dd></div></dl>' +
+          '<a class="lnk" href="' + mapUrlSH + '" target="_blank" rel="noopener">' + esc(t(C.map)) + ' ' + arrow() + '</a></div>' +
       '</div></section>' +
       '<section class="banner" data-r><img src="' + src('studio-office.jpg') + '" alt=""></section>';
 
